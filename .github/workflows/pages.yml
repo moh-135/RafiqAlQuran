@@ -27,6 +27,8 @@ jobs:
         run: npm ci
       - name: Install Edge for browser tests
         run: npx playwright install msedge --with-deps
+      - name: Build root site for browser preview tests
+        run: npm run build
       - name: Run tests and Quran fingerprint verification
         run: npm test
       - name: Configure GitHub Pages
