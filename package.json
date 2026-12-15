@@ -1,0 +1,42 @@
+{
+  "name": "rafiq-al-quran",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "predev": "node scripts/write-review-checksums.mjs",
+    "dev": "vite",
+    "verify:quran": "node scripts/verify-quran.mjs",
+    "baseline:quran": "node scripts/update-quran-baseline.mjs",
+    "review:approve": "node scripts/review-approve.mjs",
+    "compare:quranpedia": "node scripts/compare-quranpedia.mjs",
+    "shortcut:create": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File scripts/create-shortcut.ps1",
+    "build:pages": "npm run verify:quran && node scripts/write-review-checksums.mjs && tsc -b && node scripts/build-pages.mjs",
+    "build": "npm run verify:quran && node scripts/write-review-checksums.mjs && tsc -b && vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4173 --strictPort",
+    "test:unit": "node --experimental-strip-types --test tests/unit/matcher.test.ts tests/unit/speech-errors.test.ts tests/unit/speech-matcher.test.ts tests/unit/continuous-session.test.ts tests/unit/quran-asr-coverage.test.ts tests/unit/i18n.test.ts tests/unit/review-state.test.ts tests/unit/masked-word.test.ts",
+    "test": "npm run test:unit && npm run verify:quran && playwright test",
+    "audit:matcher": "node --experimental-strip-types scripts/audit-matcher.mjs",
+    "test:pages": "playwright test --config playwright.pages.config.ts"
+  },
+  "dependencies": {
+    "idb": "^8.0.3",
+    "lucide-react": "^0.468.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "autoprefixer": "^10.4.16",
+    "fontkit": "^3.0.0",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.16",
+    "typescript": "~5.6.2",
+    "vite": "^6.0.5",
+    "vite-plugin-pwa": "^0.21.1"
+  },
+  "license": "MIT"
+}

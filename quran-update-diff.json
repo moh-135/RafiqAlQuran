@@ -1,0 +1,15 @@
+{
+  "comparedAt": "2026-12-12T18:59:06.662Z",
+  "endpoint": "https://api.quranpedia.net/v1/mushafs/4",
+  "currentEdition": "Quranpedia Warsh edition 4 (local snapshot)",
+  "incomingEditionId": 4,
+  "incomingEditionName": "مصحف ورش",
+  "incomingDescription": "المصحف الكريم برواية ورش عن نافع بالخط العثماني من إصدار مجمع الملك فهد لطباعة المصحف الشريف، نسخة موافقة للمطبوع",
+  "incomingResponseSha256": "44D8C428E4A5A30B1FD03C4D293A735682708F9C8655B09AA172FEE558E33E51",
+  "incomingSurahs": 114,
+  "incomingAyahs": 6214,
+  "currentResponseSha256": "44D8C428E4A5A30B1FD03C4D293A735682708F9C8655B09AA172FEE558E33E51",
+  "differences": [],
+  "applied": false,
+  "note": "Read-only comparison. No application dataset, font, baseline, or source metadata was replaced."
+}
